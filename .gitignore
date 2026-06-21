@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.DS_Store
+*.json.bak
+/docs/__pycache__/
+rag-practice/docs/__pycache__/

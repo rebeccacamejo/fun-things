@@ -1,0 +1,90 @@
+{
+  "pipeline": "local cross-encoder (ms-marco-MiniLM-L-6-v2)",
+  "n_queries": 8,
+  "mean_score_no_reranker": 0.6,
+  "mean_score_reranker": 0.6,
+  "mean_latency_no_rerank_ms": 10.9,
+  "mean_latency_rerank_ms": 1262.3,
+  "per_query": [
+    {
+      "query": "How do black holes form?",
+      "no_reranker_score": 0.8,
+      "reranker_score": 0.8,
+      "delta": 0.0,
+      "latency_no_rerank_ms": 11.4,
+      "latency_rerank_ms": 4141.2,
+      "top_doc_no_reranker": "Black holes are regions of spacetime where gravity is so strong that nothing, no",
+      "top_doc_reranker": "Black holes are regions of spacetime where gravity is so strong that nothing, no"
+    },
+    {
+      "query": "What is CRISPR and how does it work?",
+      "no_reranker_score": 0.8,
+      "reranker_score": 0.8,
+      "delta": 0.0,
+      "latency_no_rerank_ms": 19.5,
+      "latency_rerank_ms": 927.6,
+      "top_doc_no_reranker": "CRISPR-Cas9 is a molecular tool that allows scientists to edit DNA sequences wit",
+      "top_doc_reranker": "CRISPR-Cas9 is a molecular tool that allows scientists to edit DNA sequences wit"
+    },
+    {
+      "query": "Explain transformer attention mechanism",
+      "no_reranker_score": 0.6,
+      "reranker_score": 0.6,
+      "delta": 0.0,
+      "latency_no_rerank_ms": 8.7,
+      "latency_rerank_ms": 870.6,
+      "top_doc_no_reranker": "Transformer models, introduced in the 2017 paper 'Attention Is All You Need,' us",
+      "top_doc_reranker": "Transformer models, introduced in the 2017 paper 'Attention Is All You Need,' us"
+    },
+    {
+      "query": "What caused the Berlin Conference of 1884?",
+      "no_reranker_score": 0.6,
+      "reranker_score": 0.6,
+      "delta": 0.0,
+      "latency_no_rerank_ms": 9.3,
+      "latency_rerank_ms": 884.0,
+      "top_doc_no_reranker": "The Berlin Conference of 1884\u20131885 formalized the 'Scramble for Africa' among Eu",
+      "top_doc_reranker": "The Berlin Conference of 1884\u20131885 formalized the 'Scramble for Africa' among Eu"
+    },
+    {
+      "query": "How does FAISS enable fast similarity search?",
+      "no_reranker_score": 0.0,
+      "reranker_score": 0.0,
+      "delta": 0.0,
+      "latency_no_rerank_ms": 8.8,
+      "latency_rerank_ms": 828.0,
+      "top_doc_no_reranker": ". It is the most famous unsolved problem in computer science and has profound im",
+      "top_doc_reranker": "The P vs NP problem asks whether every problem whose solution can be quickly ver"
+    },
+    {
+      "query": "What is the gut microbiome?",
+      "no_reranker_score": 0.6,
+      "reranker_score": 0.6,
+      "delta": 0.0,
+      "latency_no_rerank_ms": 10.6,
+      "latency_rerank_ms": 807.2,
+      "top_doc_no_reranker": ". The gut microbiome in particular plays roles in digestion, immune regulation, ",
+      "top_doc_reranker": ". The gut microbiome in particular plays roles in digestion, immune regulation, "
+    },
+    {
+      "query": "Explain SQL injection attacks",
+      "no_reranker_score": 0.6,
+      "reranker_score": 0.6,
+      "delta": 0.0,
+      "latency_no_rerank_ms": 9.9,
+      "latency_rerank_ms": 835.9,
+      "top_doc_no_reranker": "SQL injection is an attack where malicious SQL code is inserted into input field",
+      "top_doc_reranker": "SQL injection is an attack where malicious SQL code is inserted into input field"
+    },
+    {
+      "query": "What is ocean acidification?",
+      "no_reranker_score": 0.8,
+      "reranker_score": 0.8,
+      "delta": 0.0,
+      "latency_no_rerank_ms": 9.4,
+      "latency_rerank_ms": 803.9,
+      "top_doc_no_reranker": "Ocean acidification occurs when CO2 dissolves in seawater, forming carbonic acid",
+      "top_doc_reranker": "Ocean acidification occurs when CO2 dissolves in seawater, forming carbonic acid"
+    }
+  ]
+}

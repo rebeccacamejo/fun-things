@@ -1,0 +1,100 @@
+{
+  "n_runs": 5,
+  "scenarios": [
+    {
+      "scenario": "broad_domain",
+      "description": "Single domain filter (~200/1000 docs)",
+      "query": "attention mechanism and sequence modeling",
+      "pre_filter": {
+        "median_latency_ms": 1.77,
+        "result_count": 10,
+        "top_result": "Matter dinner our window occur",
+        "top_distance": 0.4316
+      },
+      "post_filter": {
+        "median_latency_ms": 4.45,
+        "result_count": 10,
+        "top_result": "Matter dinner our window occur",
+        "top_distance": 0.4316
+      },
+      "latency_speedup": 2.51,
+      "result_delta": 0
+    },
+    {
+      "scenario": "medium_domain_year",
+      "description": "Domain + recent years (~60/1000 docs)",
+      "query": "machine learning model training",
+      "pre_filter": {
+        "median_latency_ms": 1.57,
+        "result_count": 10,
+        "top_result": "Form significant address summer eight detail",
+        "top_distance": 0.6238
+      },
+      "post_filter": {
+        "median_latency_ms": 4.27,
+        "result_count": 10,
+        "top_result": "Form significant address summer eight detail",
+        "top_distance": 0.6238
+      },
+      "latency_speedup": 2.71,
+      "result_delta": 0
+    },
+    {
+      "scenario": "narrow_peer_reviewed",
+      "description": "Subdomain + peer reviewed (~30/1000 docs)",
+      "query": "deep learning optimization gradient",
+      "pre_filter": {
+        "median_latency_ms": 1.38,
+        "result_count": 10,
+        "top_result": "Single fly available himself",
+        "top_distance": 0.4769
+      },
+      "post_filter": {
+        "median_latency_ms": 4.14,
+        "result_count": 10,
+        "top_result": "Single fly available himself",
+        "top_distance": 0.4769
+      },
+      "latency_speedup": 3.0,
+      "result_delta": 0
+    },
+    {
+      "scenario": "numeric_high_citation",
+      "description": "High citation count (>50) \u2014 ~15% of docs",
+      "query": "neural network architecture performance",
+      "pre_filter": {
+        "median_latency_ms": 1.46,
+        "result_count": 10,
+        "top_result": "Someone never turn",
+        "top_distance": 0.4895
+      },
+      "post_filter": {
+        "median_latency_ms": 3.87,
+        "result_count": 10,
+        "top_result": "Someone never turn",
+        "top_distance": 0.4895
+      },
+      "latency_speedup": 2.65,
+      "result_delta": 0
+    },
+    {
+      "scenario": "combined_strict",
+      "description": "3-way filter: science + peer_reviewed + year>=2020 (~90/1000)",
+      "query": "experimental results and statistical significance",
+      "pre_filter": {
+        "median_latency_ms": 1.47,
+        "result_count": 10,
+        "top_result": "Face training country garden two deep",
+        "top_distance": 0.784
+      },
+      "post_filter": {
+        "median_latency_ms": 3.8,
+        "result_count": 2,
+        "top_result": "Investment society wide military marriage result able",
+        "top_distance": 0.8185
+      },
+      "latency_speedup": 2.59,
+      "result_delta": 8
+    }
+  ]
+}
